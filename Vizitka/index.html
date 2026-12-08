@@ -7,6 +7,16 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display+SC:wght@400;700;900&family=Playfair+Display:wght@400;600&family=Oswald:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
+  .btn-config 
+  {
+  display: inline-block;
+  padding: 10px 24px;
+  border: 2px solid #c8a24c;
+  color: #c8a24c;
+  background-color: #17130f;
+  text-decoration: none;
+  font-weight: bold;
+  }
   :root {
     --bg:        #0d0b0a;
     --panel:     #17130f;
@@ -65,7 +75,7 @@
       #110e0b;
     border-bottom: 1px solid var(--gold-soft);
   }
-  header::before, header::after {   /* двойные линии как в образце */
+  header::before, header::after {
     content: "";
     position: absolute;
     left: 40px; right: 40px;
@@ -83,7 +93,7 @@
     width: 72px; height: 72px;
     display: grid; place-items: center;
     border: 1px solid var(--gold);
-    transform: translateY(-50%) rotate(45deg);   /* ромб */
+    transform: translateY(-50%) rotate(45deg);
     overflow: hidden;
     background: #0b0908;
   }
@@ -206,7 +216,7 @@
     border-bottom: 1px solid rgba(141,115,54,.25);
   }
   li:last-child { border-bottom: 0; }
-  li::before {            /* «галочка» в ромбе */
+  li::before {
     content: "◆";
     position: absolute;
     left: 2px; top: 10px;
@@ -289,6 +299,8 @@
         <li>Редактор VS Code</li>
         <li>Работа в программе Blender</li>
       </ul>
+      <h3>Конфиг</h3>
+      <a href="../config.json" download="config.json" class="btn-config">Скачать конфиг</a>
     </main>
 
   </div>
